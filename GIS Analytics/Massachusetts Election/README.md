@@ -80,3 +80,5 @@ Moran (LISA) on 8-nearest-neighbour weights; k-means (k=5) archetypes on lean, s
 ## Ideas to extend
 Add voter registration by party or ACS demographics (education, income, race) and rerun the regression; compare
 with the 2018/2020/2024 races; model the swing with a spatial-lag regression; add a town search / precinct drill-down.
+
+https://github.com/BenLehmann12/Analytics-Projects/blob/main/GIS%20Analytics/Massachusetts%20Election/MAdemo1.mp4

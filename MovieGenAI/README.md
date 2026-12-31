@@ -1,4 +1,4 @@
-# Film Lab: NLP on film overviews
+# Film Project: NLP on film overviews
 
 Explore a film dataset, predict genres from plot overviews, cluster films, find similar titles and generate new film ideas, with a Streamlit app on top.
 

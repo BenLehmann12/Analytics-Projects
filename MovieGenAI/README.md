@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/d0cbfdee-564e-42d7-b704-459dbb0377e7
+
+https://github.com/user-attachments/assets/f2afc617-dcce-479e-8996-f4c26b6bd9f3
+
 # Film Project: NLP on film overviews
 
 Explore a film dataset, predict genres from plot overviews, cluster films, find similar titles and generate new film ideas, with a Streamlit app on top.
